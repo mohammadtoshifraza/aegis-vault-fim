@@ -1,0 +1,6 @@
+vault.key
+baseline.json
+fim_alerts.log
+protected_files/
+__pycache__/
+*.pyc
